@@ -1,0 +1,6 @@
+{
+  "name": "Pollution Consultants",
+  "description": "India's environmental information portal and pollution consultancy powered by A2Z Waste Management Solutions. Public regulatory guides, technical services, and compliance enquiries across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
